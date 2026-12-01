@@ -1,0 +1,8 @@
+[project]
+name = "jsontest"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = ["dbt-duckdb"]
+
+[tool.poetry]
+package-mode = false
