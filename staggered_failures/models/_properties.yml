@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: orders_batch_1
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+  - name: orders_batch_2
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+  - name: orders_batch_3
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+  - name: orders_batch_4
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+  - name: orders_batch_5
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+  - name: orders_batch_6
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
