@@ -1,0 +1,11 @@
+# One `dbt build` whose six tests fail about 15 seconds apart, so failures keep arriving mid-run.
+name: 'staggered_failures'
+version: '1.0.0'
+profile: 'default'
+
+models:
+  staggered_failures:
+    +materialized: table
+    +meta:
+      # Orchestra only reports a failure mid-run when the node names an owner or a channel.
+      owner: data-team
